@@ -1,0 +1,12 @@
+Logging:
+  PRODLoggingLevels: WARNING
+  SetupLoggingLevels: DEBUG
+Email:
+  sender: #NAME <#Email>
+  priority: #Priority Number
+  recp: #Email
+  subject: #Subject Text
+PROD_DBConnections: #can have multiple connections
+  DBConn: #SDE PATH
+TEST_DBConnections:
+  DBConn: #SDE PATH
